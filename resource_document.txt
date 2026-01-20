@@ -1,0 +1,141 @@
+FARM VAIDYA
+
+
+1. About Us : We're a passionate team of experienced agriculture scientists, extension officers, AI engineers, and innovators using Gen AI to bridge knowledge gaps, empower farmers and agriculture input company (stakeholders), and drive sustainable farming forward. Started during march 2025. 
+1.a. Vision - To empower every Indian smallholder farmer and agri-input                                                           enterprise through the transformative potential of Generative AI, fostering a    future of inclusive and sustainable agriculture.
+1.b. Mission - To build Generative AI-powered conversational voice agents that deliver real-time, personalized, and trustworthy agricultural solutions in regional Indian languages.
+1.c. values – 
+Innovation : Continuously advancing Gen AI technology to revolutionize agricultural intelligence.
+Quality : Ensuring accuracy, authenticity, and excellence in every Gen AI-powered interaction.
+Real time : Providing instant, expert-backed agricultural support when it matters most.
+Sustainability :  Promoting eco-friendly farming practices & responsible input recommendations.
+Trust : Building credibility with farmers, agri-businesses through trusted Gen AI-driven guidance.
+
+2. Solutions : 
+Uniqueness : Farm vaidya building the Zero language, zero literacy and Zero digital barrier voice agents to enable small holder farmers access the realtime information. 
+ 
+Voice Agent : We are building an AI-powered conversational voice agent that enables agri-input organizations to provide round-the-clock customer support in regional languages. The voice agent helps farmers easily access product information and clarify doubts through natural voice conversations, even in low-literacy environments. By operating 24/7 and continuously learning from interactions, it improves customer satisfaction, reduces the workload on support teams, and enables scalable, efficient engagement across rural and semi-urban regions. We support multilingual interactions in English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, Odia, and Punjabi, enabling inclusive and accessible communication across diverse regions of India. We use data provided by specific agri-input organizations to build voice agents, ensuring that responses are accurate, relevant, and aligned with clients products and services. This approach enables customized, organization-specific interactions while maintaining data privacy and delivering reliable information to end users. We offer three voice agents through telephone, website, and mobile application, enabling seamless voice-based interaction across multiple channels.
+
+Telephone Voice Agent : Our telephone-based voice agent allow farmers and stakeholders to access product information and customer support through simple phone calls. It is designed for rural and low-literacy users, delivers responses in regional languages, and operates 24/7 without human intervention, ensuring wide reach and consistent support even in areas with limited internet access. Even uneducated/illiterate farmers are also access the telephony. 
+
+
+Telephone-based Voice Agent – Use Cases (5)
+Provide 24/7 product and advisory support via simple phone calls
+
+
+Enable low-literacy farmers to access information in local languages
+
+
+Reduce human call-center load for agri-input companies and institutions
+
+
+Disseminate scheme details, input availability, and advisory messages at scale
+
+
+Ensure last-mile outreach in low-internet and rural connectivity regions
+
+
+Website Voice Agent : The website voice agent enables users to interact with the organization’s digital platform using natural voice commands. It helps visitors quickly discover product details, services, and organizational information, improving accessibility, engagement, and overall user experience for educated users, partners, and employees.
+
+Web-based Voice Agent – Use Cases (5)
+Answer visitor queries on products, services, schemes, and technologies instantly
+
+
+Capture visitor requirements and interests during exhibitions and online campaigns
+
+
+Guide dealers, employees, and partners through product catalogs using voice
+
+
+Assist researchers and students in navigating institutional websites hands-free
+
+
+Provide real-time analytics on visitor intent and frequently asked questions
+
+
+Mobile Application Voice Agent : The mobile application voice agent provides a hands-free, voice-enabled experience within agricultural mobile apps. Users can ask questions, receive spoken guidance, and navigate app features effortlessly while on the move, increasing convenience, adoption, and continuous engagement.
+
+Mobile-based Voice Agent – Use Cases (5)
+Enable farmers to ask product usage questions while working in the field
+
+
+Support extension staff with hands-free access to crop advisories and protocols
+
+
+Help FPO members navigate apps using simple voice commands
+
+
+Deliver voice-based alerts on best practices, inputs, and seasonal recommendations
+
+
+Increase app adoption by simplifying complex features through spoken guidance
+
+
+ChatBot : The AI-powered chatbot focuses on structured, text-based engagement across digital channels such as websites, mobile apps, and messaging platforms. It assists stakeholders by answering product-related queries, usage instructions, and service requests in local languages, ensuring clarity and accuracy. Designed for high-volume interactions, the chatbot handles repetitive queries efficiently, allowing human teams to focus on complex cases. Its adaptive learning capability helps refine responses based on user behavior, enabling scalable and reliable digital support across diverse geographies. We use data provided by specific agri-input organizations to build voice agents, ensuring that responses are accurate, relevant, and aligned with clients products and services. This approach enables customized, organization-specific interactions while maintaining data privacy and delivering reliable information to end users. We support multilingual interactions in English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, Odia, and Punjabi, enabling inclusive and accessible communication across diverse regions of India.
+
+ChatBot - Use Cases (5)
+
+Answer repetitive product, dosage, and usage queries instantly via text
+
+
+Support dealers and employees with quick access to technical information
+
+
+Handle high-volume stakeholder queries during campaigns and seasonal peaks
+
+
+Assist students and researchers with structured, document-based information
+
+
+Generate insights on customer needs through query and interaction analytics
+
+
+
+3. products :At FarmVaidya , we are building india’s first agricultural based ASR(Automatic Speech Recognisation). Unlike generic speech recognition systems, this ASR understands regional agricultural terminology, local crop names, dialects, and rural accents, enabling farmers to interact with digital platforms effortlessly through voice.
+3.a. project : Rythuvaani - Rythuvaani is building a Telugu agriculture domain-specific dataset for building the Speech-to-Text (STT) system that understands conversational speech in all regional dialects.
+We are collecting 30,000 hours of conversational agricultural audio from all 59 districts, ensuring a minimum of 500 hours per district to accurately capture every local dialect and speech variation. This extensive dataset will be transformed into verified audio–text pairs for fine-tuning advanced open-source STT models. By building such a rich, domain-specific corpus, we aim to enable highly accurate, responsive, and farmer-friendly conversational AI that understands real-world agricultural communication across regions.
+This dataset and STT model will directly empower 10 million farmers in Andhra Pradesh and Telangana. Farmers will be able to interact with conversational voice agents for crop advisory, input access, market information, and government schemes.Governments and agri-tech companies will have access to a scalable, indigenous AI infrastructure built specifically for agriculture 
+
+4. Founders :
+Dr Ramadugu Praveen                                                                                     
+Founder and CEO
+Dr. Ramadugu Praveen has 9 years of horticultural educational experience, including a PhD in Horticulture, which has provided him with a strong foundation in agricultural science, technology, and sustainable farming practices. His academic journey has deepened his understanding of the challenges involved in knowledge dissemination and highlighted the need for innovative solutions in the agriculture sector.In addition to his education, he has over 14 years of experience working across diversified institutions, including banking, ICAR KVK, SAU KVK, private companies, and entrepreneurship, engaging directly with farmers at the grassroots level. 
+Through these experiences, he has witnessed firsthand the gaps in accessing timely and reliable agricultural information for both farmers and stakeholders in the agri-business ecosystem. This realization led to the creation of Farm Vaidya, where he harnesses Gen AI-driven voice technology to bridge these gaps and ensure seamless, real-time, and accessible agricultural knowledge for all.
+
+G Jyotsna                                                                                                                       
+Co-Founder & COO
+G Jyotsna has an MBA in Agri-Business from MANAGE, which has equipped her with a strong foundation in agricultural economics, business strategy, and policy development. Her academic background has enabled her to design scalable, efficient, and farmer-centric systems that effectively bridge the gap between technology, agribusiness, and real-world implementation.
+In addition to her education, she has over 15 years of professional experience working across NABARD and the State Government Horticulture Department, where she has been actively involved in agricultural policy formulation, system development, and strategic execution. Through close engagement with farmers, financial institutions, and agri-enterprises, she has gained firsthand insight into the challenges of technology adoption, information dissemination, and sustainable business growth within the agricultural ecosystem. These experiences continue to shape her focus on building practical, impactful solutions that strengthen the connection between agricultural stakeholders and modern digital platforms.
+5. contact information :
+Mobile: 7382700894
+Email: ceo@farmvaidya.ai 
+Address: Door no: 8-57-20/2, Ullapeta, 
+   Chittivalasa, Bheemunipatnam, 
+   Visakhapatnam- 531162, Andhra Pradesh
+
+6. Student Related information : 
+We offer structured student internship opportunities across technical, business, and administration domains, providing hands-on exposure to real-world projects and organizational workflows. Internship domains include AI and machine learning, speech technology, finance, and social media marketing, allowing students to gain practical, industry-relevant experience. Interns work closely with experienced teams, focusing on applied learning, problem-solving, and professional development, while understanding how cross-functional teams collaborate within a growing organization.
+
+7.Investor Related Information :
+Currently, the organization is bootstrapped, and we are actively seeking strategic partners who can support our growth journey through capital, expertise, and network, and who share our commitment to building scalable and impactful solutions for the agricultural ecosystem.
+
+8.Farmer Related Services :
+We are offering solutions indirectly to the farmers by building conversational voice agents through agri-input companies. These voice agents help farmers easily get correct information about agricultural products, usage methods, and best practices in their local languages. Available 24/7, the system allows farmers to ask questions and clear their doubts at any time through simple voice conversations, reducing dependency on manual support and ensuring timely, reliable guidance for better farming decisions.
+
+9.Agri Input Organisations Information:
+We provide agri-input organizations with a unified conversational AI voice agents on web, mobile and telephone that enables 24/7 multilingual customer support for farmers, dealers, employees and other stakeholders. Through voice agents and chat bots agri-input companies can deliver accurate product information in regional languages, improve customer satisfaction, and reduce the operational burden on support teams. Built-in analytics from voice and chat interactions offer insights into customer queries and product demand, helping organizations strengthen engagement, optimize support performance, and drive sales growth.
+
+10. Cost or pricing of the products: Reach out our sale team ceo@farmvaidya.ai or cell number 7382700894
+
+11. Revenue/employee count/ technology used for development of solutions - For more details reach out our founder ceo@farmvaidya.ai or cell number 7382700894
+
+12. Advisory board: Dr Suresh Babu, International Food Policy Research Institute (IFPRI), CGIAR, Washington, DC, USA are Strategic Advisor – Generative AI for Global Agriculture at Farm Vaidya. His partnership strengthens our mission to build Generative AI voice solutions that are accessible, inclusive, and actionable, empowering farmers and driving global agricultural transformation.
+
+13. Timelines for Building Voice Agents : 
+13.1. Prototype: within 24 hours, allowing quick validation of ideas and use cases. 
+13.2. MVP: Delivered within 72 hours of prototype validation, enabling real-world testing and early adoption. 
+13.3 Enterprise-grade solutions: within 7 working days of MVP validation. 
+
+14. Incubations: 
+14.1. Inclusive Technology Business Incubator (ITBI), AI and ML, GITAM University, Visakhapatnam. 
+14.2. IIM Visakhapatnam. 
